@@ -1,7 +1,7 @@
 # DriftTwin: when a straight AFM image misses the target
 
 Microscopy Hackathon 2026, Challenge 2.10 "When Heat Bends the Image" (Denis Alikin, University of Aveiro).
-Team: **Drift Auditors** (_add member names here_). Video: _add link here_. Code: _add the link to the final commit here_.
+Team: **Drift Auditors**. Code: [github.com/Alif1831/DriftTwin](https://github.com/Alif1831/DriftTwin). Video: [Google Drive](https://drive.google.com/drive/folders/1VrMJbEB7dGf_w9U_eJo5UhBBqGk0RhRD?usp=sharing).
 
 A heated AFM can produce a straight-looking image of the wrong place. DriftTwin is a virtual heated AFM, causal drift predictors
 (a physical 7-state thermal twin and heater-history regressions), a **measured reference-strip registration with a learned
@@ -441,6 +441,15 @@ tests/            test_drifttwin.py (18), test_web_engine.py (JS engine vs Pytho
 ```
 Write your own programme as a JSON file in `programmes/` and run it with
 `python -c "from drifttwin.programme import Programme; from drifttwin.instrument import simulate; r = simulate(Programme.load('my_programme'))"`.
+
+## AI use disclosure
+
+This project was built with substantial help from an AI assistant, Claude (Anthropic), working under the team's direction. The assistant
+wrote most of the code, ran the simulations and analyses, made the figures, and drafted this README, the summary PDF, the slides and
+the video script. The team chose the challenge, set the goals, supplied the unDrift data files, commissioned three external reviews of
+the work, and decided which review findings to adopt; each adopted change was reproduced by re-running the code before release. All
+reported numbers come from the code and outputs in this repository and can be regenerated with `python -m drifttwin.pipeline`. The
+team is responsible for the submission and its claims.
 
 ## References
 
