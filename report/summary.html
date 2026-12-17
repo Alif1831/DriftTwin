@@ -25,7 +25,7 @@ figcaption{font-size:8pt;color:#5a6068;margin-top:2px}
 .pb{break-before:page}
 </style></head><body>
 <h1>DriftTwin: when a straight AFM image misses the target</h1>
-<div class="sub">Microscopy Hackathon 2026 · Challenge 2.10 "When Heat Bends the Image" (D. Alikin) · Team: <b>Drift Auditors</b> <i>[member names]</i> · Code: <i>[link to final commit]</i> · Video: <i>[link]</i> · Interactive twin: <i>web/index.html</i></div>
+<div class="sub">Microscopy Hackathon 2026 · Challenge 2.10 "When Heat Bends the Image" (D. Alikin) · Team: <b>Drift Auditors</b> · Code: <a href="https://github.com/Alif1831/DriftTwin">github.com/Alif1831/DriftTwin</a> · Video: <a href="https://drive.google.com/drive/folders/1VrMJbEB7dGf_w9U_eJo5UhBBqGk0RhRD?usp=sharing">Google Drive</a> · Interactive twin: <i>web/index.html</i></div>
 <div class="bar"></div>
 <div class="answer">
 <p>A heated AFM can produce a straight-looking image of the wrong place. DriftTwin is an executable path from a heating programme to tip-sample motion and a timed, distorted image: a virtual heated AFM (16 thermal nodes, passive cooling, stick-slip, scanner gain drift), causal drift predictors calibrated from one run, and a test of <b>when the scan can revisit the intended site, what a position check costs in scan time, and how a plausible-looking registration can fail.</b></p>
@@ -67,7 +67,8 @@ figcaption{font-size:8pt;color:#5a6068;margin-top:2px}
 <li>Next: synchronized heater/holder data with tracked non-periodic fiducials on a heated specimen; calibrate on one ramp, freeze, and count accepted matches, missed sites, rejected frames and time on an unseen ramp.</li>
 </ul>
 <h2>Reproduce</h2>
-<p><code>pip install -r requirements.txt; python -m pytest -q tests</code> (19 tests incl. browser engine vs Python); <code>python -m drifttwin.pipeline</code> (~25 min, 4 cores). Fitted models and exact versions are in <code>outputs/</code>; interactive twin: <code>web/index.html</code>.</p>
-<p class="refs">Checa Nualart et al., Nanotechnology 2023, 10.1088/1361-6528/acd34d · Dickbreder et al. (unDrift), BJNano 2023, 10.3762/bjnano.14.101 · Salmons et al., Ultramicroscopy 2010 · Kizu et al., MST 2020 · Robinson &amp; Milanfar, IEEE TIP 2004 · Shi &amp; Tomasi, CVPR 1994 · Mareš et al., Precis. Eng. 2020.</p>
+<p><code>pip install -r requirements.txt; python -m pytest -q tests</code> (19 tests incl. browser engine vs Python); <code>python -m drifttwin.pipeline</code> (~25 min). Fitted models and versions in <code>outputs/</code>; twin: <code>web/index.html</code>.</p>
+<p class="refs"><b>AI use:</b> code, analyses, figures and text were produced with an AI assistant (Claude, Anthropic) under the team’s direction; results were checked by re-running the code. Details in the README.</p>
+<p class="refs">Checa Nualart et al., Nanotechnology 2023, 10.1088/1361-6528/acd34d · Dickbreder et al. (unDrift), BJNano 2023, 10.3762/bjnano.14.101 · Salmons 2010 · Kizu 2020 · Robinson &amp; Milanfar 2004 · Shi &amp; Tomasi 1994 · Mareš 2020 (full list in README).</p>
 </div>
 </body></html>
